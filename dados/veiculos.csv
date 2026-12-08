@@ -1,51 +1,51 @@
-﻿veiculo_id,marca,modelo,ano,quilometragem_inicial
-V001,Volkswagen,Nivus Highline,2019,63869
-V002,Hyundai,Creta,2021,53609
-V003,Mercedes-Benz,C180 Avantgarde,2026,10174
-V004,BMW,530 M Sport,2018,69939
-V005,BMW,iX3,2021,91758
-V006,Honda,HR-V,2026,11147
-V007,Honda,Civic G11,2024,31081
-V008,BYD,Seal,2022,35539
-V009,BMW,530 M Sport,2023,40703
-V010,BMW,iX3,2023,31041
-V011,BMW,X6,2019,103302
-V012,Volkswagen,Nivus Comfort,2022,42871
-V013,Honda,Civic G11,2019,101198
-V014,Honda,Civic G11,2022,65659
-V015,BMW,iX3,2019,72584
-V016,Hyundai,Creta,2022,41542
-V017,Volvo,XC60,2024,33036
-V018,Volkswagen,Nivus Highline,2023,38557
-V019,BMW,320i,2021,73868
-V020,Mercedes-Benz,C180 Avantgarde,2019,136763
-V021,Audi,Q5 Sportback,2026,3177
-V022,Renault,Kardian,2024,35829
-V023,Honda,Civic G11,2021,67981
-V024,Hyundai,Creta,2018,112416
-V025,Audi,Q3,2019,89984
-V026,BMW,X2,2021,87877
-V027,Volkswagen,Nivus Highline,2025,15179
-V028,Audi,Q5,2021,95315
-V029,Audi,Q3,2024,42163
-V030,BMW,320i,2021,60178
-V031,Honda,Civic G9,2019,63693
-V032,Audi,Q5,2020,99767
-V033,Volvo,EX30,2024,38767
-V034,Renault,Kardian,2026,9564
-V035,Honda,HR-V,2019,122450
-V036,Volkswagen,Nivus Highline,2023,34789
-V037,BMW,530 M Sport,2020,93151
-V038,Audi,Q3,2026,8817
-V039,Volvo,XC60,2022,75745
-V040,BMW,iX3,2020,87902
-V041,Honda,Civic G11,2026,10313
-V042,BMW,X2,2025,10651
-V043,BMW,320i,2022,49141
-V044,Hyundai,Creta,2019,74283
-V045,Volvo,EX30,2026,2603
-V046,Mercedes-Benz,C180 Avantgarde,2025,20212
-V047,Audi,Q3,2026,7432
-V048,BMW,iX3,2026,5607
-V049,BMW,X6,2023,54510
-V050,Renault,Kardian,2019,88608
+veiculo_id,marca,modelo,ano,quilometragem_inicial,logo_marca_url,foto_modelo_url
+V001,Volkswagen,Nivus Highline,2019,63869,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volkswagen.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/nivus_highline.png
+V002,Hyundai,Creta,2021,53609,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/hyundai.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/creta.png
+V003,Mercedes-Benz,C180 Avantgarde,2026,10174,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/mercedes-benz.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/c180_avantgarde.png
+V004,BMW,530 M Sport,2018,69939,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/530_m_sport.png
+V005,BMW,iX3,2021,91758,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/ix3.png
+V006,Honda,HR-V,2026,11147,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/hr-v.png
+V007,Honda,Civic G11,2024,31081,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/civic_g11.png
+V008,BYD,Seal,2022,35539,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/byd.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/seal.png
+V009,BMW,530 M Sport,2023,40703,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/530_m_sport.png
+V010,BMW,iX3,2023,31041,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/ix3.png
+V011,BMW,X6,2019,103302,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/x6.png
+V012,Volkswagen,Nivus Comfort,2022,42871,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volkswagen.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/nivus_comfort.png
+V013,Honda,Civic G11,2019,101198,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/civic_g11.png
+V014,Honda,Civic G11,2022,65659,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/civic_g11.png
+V015,BMW,iX3,2019,72584,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/ix3.png
+V016,Hyundai,Creta,2022,41542,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/hyundai.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/creta.png
+V017,Volvo,XC60,2024,33036,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volvo.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/xc60.png
+V018,Volkswagen,Nivus Highline,2023,38557,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volkswagen.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/nivus_highline.png
+V019,BMW,320i,2021,73868,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/320i.png
+V020,Mercedes-Benz,C180 Avantgarde,2019,136763,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/mercedes-benz.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/c180_avantgarde.png
+V021,Audi,Q5 Sportback,2026,3177,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/q5_sportback.png
+V022,Renault,Kardian,2024,35829,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/renault.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/kardian.png
+V023,Honda,Civic G11,2021,67981,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/civic_g11.png
+V024,Hyundai,Creta,2018,112416,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/hyundai.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/creta.png
+V025,Audi,Q3,2019,89984,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/q3.png
+V026,BMW,X2,2021,87877,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/x2.png
+V027,Volkswagen,Nivus Highline,2025,15179,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volkswagen.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/nivus_highline.png
+V028,Audi,Q5,2021,95315,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/q5.png
+V029,Audi,Q3,2024,42163,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/q3.png
+V030,BMW,320i,2021,60178,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/320i.png
+V031,Honda,Civic G9,2019,63693,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/civic_g9.png
+V032,Audi,Q5,2020,99767,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/q5.png
+V033,Volvo,EX30,2024,38767,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volvo.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/ex30.png
+V034,Renault,Kardian,2026,9564,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/renault.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/kardian.png
+V035,Honda,HR-V,2019,122450,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/hr-v.png
+V036,Volkswagen,Nivus Highline,2023,34789,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volkswagen.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/nivus_highline.png
+V037,BMW,530 M Sport,2020,93151,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/530_m_sport.png
+V038,Audi,Q3,2026,8817,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/q3.png
+V039,Volvo,XC60,2022,75745,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volvo.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/xc60.png
+V040,BMW,iX3,2020,87902,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/ix3.png
+V041,Honda,Civic G11,2026,10313,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/honda.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/civic_g11.png
+V042,BMW,X2,2025,10651,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/x2.png
+V043,BMW,320i,2022,49141,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/320i.png
+V044,Hyundai,Creta,2019,74283,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/hyundai.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/creta.png
+V045,Volvo,EX30,2026,2603,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/volvo.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/ex30.png
+V046,Mercedes-Benz,C180 Avantgarde,2025,20212,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/mercedes-benz.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/c180_avantgarde.png
+V047,Audi,Q3,2026,7432,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/q3.png
+V048,BMW,iX3,2026,5607,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/ix3.png
+V049,BMW,X6,2023,54510,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/x6.png
+V050,Renault,Kardian,2019,88608,https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/renault.png,https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros/kardian.png
