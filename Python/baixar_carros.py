@@ -7,7 +7,7 @@ from PIL import Image
 from rembg import remove, new_session
 
 # ==============================================================================
-# ATUALIZA APENAS O NIVUS COMFORT BUSCANDO "Volkswagen Nivus Highline"
+# ATUALIZA APENAS O NIVUS COMFORT PARA FOTO EXATA DE FRENTE 3/4
 # ==============================================================================
 
 os.makedirs("assets/carros", exist_ok=True)
@@ -34,7 +34,7 @@ buscas_modelos = {
     "Civic G10": "Honda Civic (tenth generation)",
     "Civic G11": "Honda Civic (eleventh generation)",
     "Seal": "BYD Seal front",
-    "Nivus Comfort": "Volkswagen Nivus Highline",
+    "Nivus Comfort": "Volkswagen Nivus Highline 200 TSI front",
     "Nivus Highline": "Volkswagen Taigo Style front",
     "C180 Avantgarde": "Mercedes-Benz W206 front",
 }
@@ -44,7 +44,7 @@ modelos_atualizar = [
 ]
 
 headers = {
-    "User-Agent": "FrotaDashboardProject/7.0 (https://github.com/ronissonlobato88-tech/analise-manutencao-frota)"
+    "User-Agent": "FrotaDashboardProject/8.0 (https://github.com/ronissonlobato88-tech/analise-manutencao-frota)"
 }
 
 session_rembg = new_session("u2net")
@@ -97,9 +97,9 @@ for modelo in modelos_atualizar:
     except Exception as e:
         print(f"  -> Erro em {modelo}: {e}")
 
-# Atualiza os CSVs com ?v=7 para forçar o Power BI a recarregar o Nivus Comfort
+# Atualiza os CSVs com ?v=8 para forçar o Power BI a recarregar o Nivus Comfort
 mapa_github_urls = {
-    m: f"{GITHUB_RAW_BASE}/{m.lower().replace(' ', '_')}.png?v=7"
+    m: f"{GITHUB_RAW_BASE}/{m.lower().replace(' ', '_')}.png?v=8"
     for m in buscas_modelos
 }
 
