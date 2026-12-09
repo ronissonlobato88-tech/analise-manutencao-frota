@@ -7,7 +7,7 @@ from PIL import Image
 from rembg import remove, new_session
 
 # ==============================================================================
-# SCRIPT COMPLETO E DIRETO - BAIXA E RECORTA OS 5 CARROS RESTANTES EM 3/4 FRONTAL
+# ATUALIZA APENAS O NIVUS COMFORT BUSCANDO "Volkswagen Nivus Highline"
 # ==============================================================================
 
 os.makedirs("assets/carros", exist_ok=True)
@@ -34,22 +34,17 @@ buscas_modelos = {
     "Civic G10": "Honda Civic (tenth generation)",
     "Civic G11": "Honda Civic (eleventh generation)",
     "Seal": "BYD Seal front",
-    "Nivus Comfort": "Volkswagen Nivus front",
+    "Nivus Comfort": "Volkswagen Nivus Highline",
     "Nivus Highline": "Volkswagen Taigo Style front",
     "C180 Avantgarde": "Mercedes-Benz W206 front",
 }
 
-# Apenas os 5 que faltaram (Nivus Highline e Creta já foram atualizados!)
 modelos_atualizar = [
-    "C180 Avantgarde",
-    "320i",
-    "Q3",
-    "X2",
     "Nivus Comfort",
 ]
 
 headers = {
-    "User-Agent": "FrotaDashboardProject/6.0 (https://github.com/ronissonlobato88-tech/analise-manutencao-frota)"
+    "User-Agent": "FrotaDashboardProject/7.0 (https://github.com/ronissonlobato88-tech/analise-manutencao-frota)"
 }
 
 session_rembg = new_session("u2net")
@@ -99,13 +94,12 @@ for modelo in modelos_atualizar:
         img.save(caminho_png, format="PNG", optimize=True)
 
         print(f"  -> OK! Salvo: {caminho_png}")
-        time.sleep(0.5)
     except Exception as e:
         print(f"  -> Erro em {modelo}: {e}")
 
-# Atualiza os CSVs com ?v=6 para forçar o Power BI a recarregar as imagens
+# Atualiza os CSVs com ?v=7 para forçar o Power BI a recarregar o Nivus Comfort
 mapa_github_urls = {
-    m: f"{GITHUB_RAW_BASE}/{m.lower().replace(' ', '_')}.png?v=6"
+    m: f"{GITHUB_RAW_BASE}/{m.lower().replace(' ', '_')}.png?v=7"
     for m in buscas_modelos
 }
 
@@ -116,4 +110,4 @@ for caminho_csv in ["dados/veiculos.csv", "veiculos.csv"]:
         df.to_csv(caminho_csv, index=False)
         print(f"CSV atualizado: {caminho_csv}")
 
-print("\n=== CONCLUÍDO! Todos os carros atualizados em 3/4 frontal! ===")
+print("\n=== CONCLUÍDO! Nivus Comfort atualizado! ===")
