@@ -7,14 +7,13 @@ from PIL import Image
 from rembg import remove, new_session
 
 # ==============================================================================
-# SCRIPT COMPLETO E DIRETO - BAIXA E RECORTA OS CARROS EM ÂNGULO 3/4 FRONTAL
+# SCRIPT COMPLETO E DIRETO - BAIXA E RECORTA OS 5 CARROS RESTANTES EM 3/4 FRONTAL
 # ==============================================================================
 
 os.makedirs("assets/carros", exist_ok=True)
 
 GITHUB_RAW_BASE = "https://raw.githubusercontent.com/ronissonlobato88-tech/analise-manutencao-frota/main/assets/carros"
 
-# Modelos da frota e termos de busca para visão 3/4 frontal (sem outro carro atrás)
 buscas_modelos = {
     "HR-V": "Honda HR-V",
     "Prelude": "Honda Prelude",
@@ -40,10 +39,8 @@ buscas_modelos = {
     "C180 Avantgarde": "Mercedes-Benz W206 front",
 }
 
-# Modelos específicos que serão atualizados agora (os 7 solicitados)
+# Apenas os 5 que faltaram (Nivus Highline e Creta já foram atualizados!)
 modelos_atualizar = [
-    "Nivus Highline",
-    "Creta",
     "C180 Avantgarde",
     "320i",
     "Q3",
@@ -72,7 +69,7 @@ def buscar_foto_commons(termo):
         "iiprop": "url",
         "iiurlwidth": 500,
     }
-    resp = requests.get(api_url, params=params, headers=headers, timeout=15)
+    resp = requests.get(api_url, params=params, headers=headers, timeout=30)
     resp.raise_for_status()
     pages = resp.json().get("query", {}).get("pages", {})
     for page in pages.values():
@@ -93,7 +90,7 @@ for modelo in modelos_atualizar:
             print(f"  -> Foto não encontrada para {modelo}")
             continue
 
-        resp_img = requests.get(img_url, headers=headers, timeout=20)
+        resp_img = requests.get(img_url, headers=headers, timeout=30)
         resp_img.raise_for_status()
 
         img_sem_fundo = remove(resp_img.content, session=session_rembg)
@@ -119,4 +116,4 @@ for caminho_csv in ["dados/veiculos.csv", "veiculos.csv"]:
         df.to_csv(caminho_csv, index=False)
         print(f"CSV atualizado: {caminho_csv}")
 
-print("\n=== CONCLUÍDO! Todos os 7 carros atualizados em 3/4 frontal! ===")
+print("\n=== CONCLUÍDO! Todos os carros atualizados em 3/4 frontal! ===")
