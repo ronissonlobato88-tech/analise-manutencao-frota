@@ -1,13 +1,12 @@
 import os
 import io
-import time
 import requests
 import pandas as pd
 from PIL import Image
 from rembg import remove, new_session
 
 # ==============================================================================
-# ATUALIZA APENAS O NIVUS COMFORT PARA FOTO EXATA DE FRENTE 3/4
+# ATUALIZA APENAS O NIVUS COMFORT PARA A FOTO DE FRENTE 3/4 EXATA
 # ==============================================================================
 
 os.makedirs("assets/carros", exist_ok=True)
@@ -34,32 +33,25 @@ buscas_modelos = {
     "Civic G10": "Honda Civic (tenth generation)",
     "Civic G11": "Honda Civic (eleventh generation)",
     "Seal": "BYD Seal front",
-    "Nivus Comfort": "Volkswagen Nivus Highline 200 TSI front",
+    "Nivus Comfort": "File:2021 Volkswagen Nivus Highline 200 TSI (front).jpg",
     "Nivus Highline": "Volkswagen Taigo Style front",
     "C180 Avantgarde": "Mercedes-Benz W206 front",
 }
 
-modelos_atualizar = [
-    "Nivus Comfort",
-]
-
 headers = {
-    "User-Agent": "FrotaDashboardProject/8.0 (https://github.com/ronissonlobato88-tech/analise-manutencao-frota)"
+    "User-Agent": "FrotaDashboardProject/9.0 (https://github.com/ronissonlobato88-tech/analise-manutencao-frota)"
 }
 
 session_rembg = new_session("u2net")
 
 
-def buscar_foto_commons(termo):
-    """Busca a miniatura no Wikimedia Commons pelo termo especificado."""
+def buscar_foto_exata_commons(titulo_arquivo):
+    """Busca diretamente pelo nome exato do arquivo no Wikimedia Commons."""
     api_url = "https://commons.wikimedia.org/w/api.php"
     params = {
         "action": "query",
         "format": "json",
-        "generator": "search",
-        "gsrsearch": f"filetype:bitmap {termo}",
-        "gsrnamespace": 6,
-        "gsrlimit": 1,
+        "titles": titulo_arquivo,
         "prop": "imageinfo",
         "iiprop": "url",
         "iiurlwidth": 500,
@@ -73,18 +65,14 @@ def buscar_foto_commons(termo):
     return None
 
 
-for modelo in modelos_atualizar:
-    termo = buscas_modelos[modelo]
-    nome_arquivo = modelo.lower().replace(" ", "_") + ".png"
-    caminho_png = os.path.join("assets/carros", nome_arquivo)
+modelo = "Nivus Comfort"
+nome_arquivo = "nivus_comfort.png"
+caminho_png = os.path.join("assets/carros", nome_arquivo)
 
-    try:
-        print(f"Atualizando {modelo} ({termo})...")
-        img_url = buscar_foto_commons(termo)
-        if not img_url:
-            print(f"  -> Foto não encontrada para {modelo}")
-            continue
-
+try:
+    print(f"Atualizando {modelo} com arquivo exato de frente...")
+    img_url = buscar_foto_exata_commons(buscas_modelos[modelo])
+    if img_url:
         resp_img = requests.get(img_url, headers=headers, timeout=30)
         resp_img.raise_for_status()
 
@@ -92,14 +80,15 @@ for modelo in modelos_atualizar:
         img = Image.open(io.BytesIO(img_sem_fundo)).convert("RGBA")
         img = img.resize((400, 240), Image.Resampling.LANCZOS)
         img.save(caminho_png, format="PNG", optimize=True)
-
         print(f"  -> OK! Salvo: {caminho_png}")
-    except Exception as e:
-        print(f"  -> Erro em {modelo}: {e}")
+    else:
+        print("  -> Foto não encontrada.")
+except Exception as e:
+    print(f"  -> Erro em {modelo}: {e}")
 
-# Atualiza os CSVs com ?v=8 para forçar o Power BI a recarregar o Nivus Comfort
+# Atualiza os CSVs com ?v=9 para o Power BI recarregar a nova imagem
 mapa_github_urls = {
-    m: f"{GITHUB_RAW_BASE}/{m.lower().replace(' ', '_')}.png?v=8"
+    m: f"{GITHUB_RAW_BASE}/{m.lower().replace(' ', '_')}.png?v=9"
     for m in buscas_modelos
 }
 
@@ -110,4 +99,4 @@ for caminho_csv in ["dados/veiculos.csv", "veiculos.csv"]:
         df.to_csv(caminho_csv, index=False)
         print(f"CSV atualizado: {caminho_csv}")
 
-print("\n=== CONCLUÍDO! Nivus Comfort atualizado! ===")
+print("\n=== CONCLUÍDO! Nivus Comfort agora está de frente! ===")
