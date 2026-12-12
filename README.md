@@ -17,14 +17,23 @@ Consolidar os registros históricos de manutenção (`manutencoes`) e cadastro d
 
 ## 📈 Principais Indicadores e Insights
 
-* **Custo Total de Manutenção:** **R$ 51 Mi** acumulados no período analisado.
-* **Tempo Parado Total:** **35 Mil horas** de indisponibilidade operacional da frota.
-* **Distribuição por Tipo de Manutenção:**
-  * **Corretiva:** ~R$ 24 Mi (**46,24%**) — principal ofensor financeiro, indicando oportunidade para reforçar planos preventivos.
-  * **Preventiva:** ~R$ 16 Mi (**32,06%**).
-  * **Pneus e Suspensão:** ~R$ 11 Mi (**21,70%**).
-* **Impacto por Marca:** A fabricante **BMW** lidera o ranking de horas paradas, seguida por Honda e Volkswagen, exigindo acompanhamento específico de disponibilidade e peças.
+Principais Indicadores e Insights
 
+Custo Total de Manutenção: R$ 51 Mi acumulados no período analisado (500 ordens de serviço registradas).
+
+Custo Médio por Manutenção: R$ 101,99 Mil por OS executada.
+
+Tempo Parado Total: 35 Mil horas de indisponibilidade operacional da frota.
+
+Distribuição por Tipo de Manutenção:
+
+Corretiva: R$ 24 Mi (46,24%) — principal ofensor financeiro, indicando oportunidade para reforçar planos preventivos.
+
+Preventiva: R$ 16 Mi (32,06%).
+
+Pneus e Suspensão: R$ 11 Mi (21,70%).
+
+Impacto por Marca e Modelo: A fabricante BMW lidera o ranking de horas paradas, seguida por Honda e Volkswagen, com card dinâmico de Destaque do Veículo (foto e logotipo da montadora) para inspeção individual por modelo.
 ---
 
 ## 🛠️ Ferramentas e Técnicas Utilizadas
