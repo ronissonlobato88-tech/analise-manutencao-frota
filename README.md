@@ -17,8 +17,6 @@ Consolidar os registros históricos de manutenção (`manutencoes`) e cadastro d
 
 ## 📈 Principais Indicadores e Insights
 
-Principais Indicadores e Insights
-
 Custo Total de Manutenção: R$ 51 Mi acumulados no período analisado (500 ordens de serviço registradas).
 
 Custo Médio por Manutenção: R$ 101,99 Mil por OS executada.
